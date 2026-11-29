@@ -1,0 +1,11 @@
+[project]
+name = "cold-email-agent"
+version = "0.1.0"
+description = "A minimal cold-email agent: OpenAI SDK + free LLM provider + Gmail SMTP, managed with uv"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "openai>=1.50.0",      # the client library (works with Gemini / Groq / Ollama via base_url)
+    "python-dotenv>=1.0.0", # loads secrets from the .env file
+    "streamlit>=1.40.0"    # the web UI
+]
